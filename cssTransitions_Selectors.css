@@ -1,0 +1,62 @@
+
+article{
+    color: lightgray;
+    transform: scale(0.9);
+    transition: color 2s, transform 2s;
+
+}
+
+article:hover{
+    color: black;
+    transform: scale(1.0);
+    transition: color 2s, transform 2s;
+
+}
+
+
+article > p:first-of-type:first-letter {
+    font-family: "Times New Roman", Times, serif;
+    font-size: 36px;
+}
+
+
+a[href*="http:"]::after{
+    margin-left: 5px;
+    content: url("arrow.png")
+
+}
+
+#menuItems button {
+    background-color: lightpink;
+    color:black;
+    width: 150px;
+    transition: background-color 0.5s;
+
+}
+
+#menuItems button:hover {
+    background-color: rgb(221, 80, 127);
+    transition: background-color 0.5s;
+}
+
+
+#jumpMenu{
+    display: none;
+    list-style: none;
+    margin:0;
+}
+
+#recentArticles:hover + #jumpMenu,#jumpMenu:hover{
+    display: block;
+}
+
+#jumpMenu li a{
+    display: block;
+    background-color: rgb(92, 27, 109);
+    color: rgb(0, 0, 0);
+}
+
+#jumpMenu li a:hover{
+    background-color: rgb(32, 0, 61);
+    color: white;
+}
